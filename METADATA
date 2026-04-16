@@ -13,9 +13,9 @@ third_party {
   }
   homepage: "https://github.com/krrishnarraj/clpeak"
   identifier {
-    type: "Archive"
-    value: "https://github.com/krrishnarraj/clpeak/archive/1.1.6.zip"
-    version: "1.1.6"
-    primary_source: true
+    type: "Git"
+    value: "https://github.com/krrishnarraj/clpeak.git"
+    version: "f02e442ee618e4610c8b0cc11f4686ae1afbbcda"
+    closest_version: "1.1.6"
   }
 }
